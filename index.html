@@ -13,7 +13,11 @@
   <meta property="og:description" content="Explore a sample Zoom call and see the Android app in private preview.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://zapbotz.com/">
-  <meta property="og:image" content="https://zapbotz.com/assets/zap.png">
+  <meta property="og:image" content="https://zapbotz.com/assets/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A ZapBotz concept call alongside a private bot conversation">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="assets/zap.png">
   <link rel="apple-touch-icon" href="assets/zap.png">
   <link rel="preload" as="font" href="assets/spacegrotesk.woff2" type="font/woff2" crossorigin>
@@ -41,7 +45,7 @@
   <header class="mast"><div class="wrap nav">
     <a class="brand" href="#top"><img src="assets/zap.png" width="42" height="42" alt="">ZapBotz</a>
     <nav aria-label="Main"><a href="#tour">How it works</a><a href="#bots">Meet the bots</a><a href="#screens">App screens</a><a href="#faq">FAQ</a></nav>
-    <a class="button primary small" href="#tour">Preview a call <svg><use href="#up"/></svg></a>
+    <a class="button primary small" href="#demo">Preview a call <svg><use href="#up"/></svg></a>
   </div></header>
   <main id="intro">
     <section class="hero">
@@ -51,7 +55,7 @@
           <h1><span class="gradient">Your bots.</span><br>One meeting.</h1>
           <p class="lead">Keep Zoom in view while you chat privately with your bots. You choose who speaks and what everyone sees.</p>
           <div class="actions">
-            <a class="button primary" href="#tour"><svg><use href="#play"/></svg>Try the demo</a>
+            <a class="button primary" href="#demo"><svg><use href="#play"/></svg>Try the demo</a>
             <a class="button soft" href="#screens">See the app <svg><use href="#down"/></svg></a>
           </div>
         </div>
@@ -87,11 +91,11 @@
     <section id="bots" class="bots wrap" aria-labelledby="cast-title">
       <h2 id="cast-title">Meet the bots</h2>
       <div class="roster">
-        <a href="#tour" data-bot="duet"><span class="avatar duet"></span><span>Duet<small>Claude</small></span></a>
-        <a href="#tour" data-bot="dots"><span class="avatar dots"></span><span>Dots<small>Xavier</small></span></a>
-        <a href="#tour" data-bot="muse"><span class="avatar muse"></span><span>Muse<small>Theo</small></span></a>
-        <a href="#tour" data-bot="grok"><span class="avatar grok"></span><span>Grok Bot<small>xAI</small></span></a>
-        <a href="#tour" data-bot="claw"><span class="avatar claw"></span><span>OpenClaw<small>Planned</small></span></a>
+        <a href="#demo" data-bot="duet"><span class="avatar duet"></span><span>Duet<small>Claude</small></span></a>
+        <a href="#demo" data-bot="dots"><span class="avatar dots"></span><span>Dots<small>Xavier</small></span></a>
+        <a href="#demo" data-bot="muse"><span class="avatar muse"></span><span>Muse<small>Theo</small></span></a>
+        <a href="#demo" data-bot="grok"><span class="avatar grok"></span><span>Grok Bot<small>xAI</small></span></a>
+        <a href="#demo" data-bot="claw"><span class="avatar claw"></span><span>OpenClaw<small>Planned</small></span></a>
       </div>
     </section>
     <section class="wrap section tour" id="tour">
@@ -100,9 +104,9 @@
         <h2>Pass the mic.</h2>
         <p>Try a sample conversation. Choose a bot, then decide when the group hears from it.</p>
       </div>
-      <div class="demo">
+      <div class="demo" id="demo" role="region" aria-label="Scripted call demo">
         <div class="stage" id="stage" data-mode="private">
-          <div class="stage-label"><span>Paris trip</span><span>Call preview</span></div>
+          <div class="stage-label"><span>Paris trip</span><span>Scripted preview</span></div>
           <div class="focus muse" id="portrait"><span class="pic"></span></div>
           <div class="slide" hidden><span>Paris &nbsp; / &nbsp; Day 1</span><b id="idea"></b></div>
           <div class="stage-label"><span id="stage-who">Theo</span><span id="stage-state">Mic off</span></div>
