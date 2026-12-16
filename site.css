@@ -38,7 +38,11 @@ nav a:hover,.foot>a:hover{color:#6551d9}
 .kicker{color:#067ea5;letter-spacing:.235em;text-transform:uppercase;font-size:12px;font-weight:700;gap:12px}
 .dot{display:inline-block;border-radius:50%;background:#079ad1;box-shadow:0 0 0 5px #0bace014;width:8px;height:8px;margin-left:4px}
 h1{font-size:clamp(53px,6.24vw,97px);line-height:1.03;letter-spacing:-.071em;margin:23px 0 26px}
-.gradient{color:#5755ea;background:var(--gradient);background-clip:text;-webkit-text-fill-color:transparent;display:inline-block;padding:0 .055em .045em 0}
+.gradient{color:#5755ea;display:inline-block;padding:0 .055em .045em 0}
+@supports (-webkit-background-clip:text) or (background-clip:text){
+  .gradient{background:var(--gradient);-webkit-background-clip:text;background-clip:text;color:transparent}
+}
+@media(forced-colors:active){.gradient{background:none;color:CanvasText}}
 .lead{font-size:clamp(17px,1.47vw,22px);letter-spacing:-.025em;line-height:1.6;color:var(--text);max-width:min(460px,91%);text-wrap:pretty}
 .actions{gap:14px;margin-top:34px;flex-wrap:wrap}
 .visual{margin-right:-3.4%;min-width:0}
