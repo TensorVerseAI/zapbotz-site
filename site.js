@@ -1,4 +1,9 @@
 'use strict';
+// Keep visitors on the secure site during custom-domain certificate updates.
+// Pages normally upgrades the request before any HTML or scripts are served.
+if(location.protocol==='http:'&&['zapbotz.com','www.zapbotz.com'].includes(location.hostname)){
+  location.replace('https://zapbotz.com/'+location.hash);
+}
 const samples={
   muse:['Theo','What should we do first?','Start with a walk along the Seine, then stop for lunch near the Eiffel Tower.','A morning on the Seine'],
   dots:['Xavier','What should we bring for the walk?','Bring a light jacket, water and comfortable shoes. I’d pack a small umbrella too.','What to pack for Paris'],
